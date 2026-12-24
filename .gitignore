@@ -8,3 +8,6 @@
 .psc-ide-port
 /.spago/
 .purs-repl
+__pycache__/
+.pytest_cache/
+.venv/

@@ -1,0 +1,37 @@
+package:
+  name: uuid
+  dependencies:
+    - effect
+    - maybe
+    - prelude
+  test:
+    main: Test.Main
+    dependencies:
+      - aff
+      - assert
+      - console
+      - partial
+      - spec
+      - strings
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    assert:
+      git: "https://github.com/0x000000000000000000001/pypurs-assert.git"
+      ref: "main"
+    console:
+      git: "https://github.com/0x000000000000000000001/pypurs-console.git"
+      ref: "main"
+    effect:
+      git: "https://github.com/0x000000000000000000001/pypurs-effect.git"
+      ref: "main"
+    partial:
+      git: "https://github.com/0x000000000000000000001/pypurs-partial.git"
+      ref: "main"
+    prelude:
+      git: "https://github.com/0x000000000000000000001/pypurs-prelude.git"
+      ref: "main"
+    strings:
+      git: "https://github.com/0x000000000000000000001/pypurs-strings.git"
+      ref: "main"
